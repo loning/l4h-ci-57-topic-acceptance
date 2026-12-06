@@ -9,5 +9,33 @@
   "harness_revision": "5387791f1d524bd114e7303a2df70f0a4a85bf9d",
   "repository": "loning/l4h-ci-57-topic-acceptance",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "For every natural number n, n + 0 = n.",
+          "title": "Adding zero preserves every natural number",
+          "value": "Verify a minimal public example of natural-number addition."
+        },
+        "zh": {
+          "statement": "每个自然数加零都等于自身。",
+          "title": "自然数加零不变",
+          "value": "用公开的自然数加法样例验证登记流程。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Lean4Human integration pilot"
+        ],
+        "locator": "Original statement",
+        "path": "README.md",
+        "prior_credit": "Lean4Human public integration pilot, Adding Zero Preserves Every Nat. Original input: https://github.com/loning/L4H-20261202-155852-F922-AddingZeroPreservesEveryNat/tree/0bc0f47701e25cb68de26dfedf032db8d317a9e1/lean/preparation/portal-publication. Staging reproduction for CI acceptance.",
+        "revision": "94aa212c1a069f484e6ed013b2277fbd82ded1fc",
+        "sha256": "affc652b5dc97b6dba82d6af2889cd6b7631eb112a79850cc64707f42937ccea"
+      },
+      "state": "preparing",
+      "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719"
+    }
+  }
 }
