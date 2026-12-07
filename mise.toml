@@ -1,0 +1,6 @@
+[tools."http:chrono-judge-registration"]
+version = "0.1.41"
+bin = "chrono-judge-registration"
+[tools."http:chrono-judge-registration".platforms]
+linux-x64 = { url = "https://github.com/loning/l4h-ci-57-topic-acceptance/releases/download/staging-registration-4af7111/chrono-judge-registration-linux-x86_64", checksum = "sha256:e20e7fa577bcd6a0ed2eedae32735123f1113707632c2c9ea60f2dde11cc762c" }
+macos-arm64 = { url = "https://github.com/loning/l4h-ci-57-topic-acceptance/releases/download/staging-registration-4af7111/chrono-judge-registration-macos-aarch64", checksum = "sha256:63374c40608561442ca0ca215ac5de6d43a4f97f10fda09279637cea3c7abe01" }
